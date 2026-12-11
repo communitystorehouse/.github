@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.communitystorehouse.org">
-    <img src="https://raw.githubusercontent.com/communitystorehouse/brand/main/community-storehouse-brand/assets/logo_fullcolor.png" alt="Community Storehouse" width="340">
+    <img src="https://raw.githubusercontent.com/communitystorehouse/.github/main/profile/logo_fullcolor.png" alt="Community Storehouse" width="340">
   </a>
 </p>
 
@@ -34,9 +34,7 @@ toward stability with food, clothing, education and support. We're based on Katy
 | **Upscale Resale** | Our nonprofit thrift store; every purchase and donation helps fund our programs |
 
 ### On GitHub
-| Repository | What's inside |
-|---|---|
-| [**brand**](https://github.com/communitystorehouse/brand) | Letterhead, logos, the Brand Standards Guide and a Claude Skill that applies our brand to Word documents |
+Our working repositories (brand kit, templates, grant and impact-reporting resources) are private and shared with staff and partners by invitation.
 
 ### Get involved
 - **Give:** [communitystorehouse.org/donate](https://www.communitystorehouse.org/donate)
@@ -47,3 +45,4 @@ toward stability with food, clothing, education and support. We're based on Katy
 
 <sub>Community Storehouse · 12001 Katy Rd., Fort Worth, TX 76244 · 817-431-3340 ·
 Christian Community Storehouse, Inc. is a 501(c)(3) nonprofit organization (EIN 75-1929755).</sub>
+
